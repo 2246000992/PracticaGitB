@@ -1,0 +1,7 @@
+body { 
+    font-family: system-ui, Arial, sans-serif; margin: 2rem; line-height: 1.4;
+}
+
+.btn {
+    padding: .6rem 1rem; border: 1px solid #ccc; border-radius: .5rem; cursor: pointer;
+}
